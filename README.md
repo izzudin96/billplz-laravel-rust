@@ -44,14 +44,17 @@ Two details worth knowing:
 
 ```toml
 [dependencies]
-billplz-laravel = { git = "https://github.com/izzudin96/billplz-laravel-rust", branch = "main" }
+billplz-laravel = "0.1"
 ```
 
 For the Laravel service provider and config section:
 
 ```toml
-billplz-laravel = { git = "https://github.com/izzudin96/billplz-laravel-rust", branch = "main", features = ["laravel"] }
+billplz-laravel = { version = "0.1", features = ["laravel"] }
 ```
+
+The core crate builds on Rust 1.85. The optional `laravel` feature follows
+`laravel-rust`, which currently needs a newer toolchain (1.99+).
 
 ## Usage
 
